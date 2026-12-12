@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter to My Prayer Partner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <main class="container">
+        <!-- Tela Inicial: O Envelope -->
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope" id="envelope">
+                <div class="flap"></div>
+                <div class="pocket"></div>
+                <div class="wax-seal" id="openBtn" title="Clique para abrir">
+                    <span>♥</span>
+                </div>
+                <div class="envelope-label">Para Você</div>
+            </div>
+            <p class="instruction">Clique no selo para abrir a carta</p>
+        </div>
+
+        <!-- Conteúdo da Carta (Oculto inicialmente) -->
+        <article class="letter-paper hidden" id="letterPaper">
+            <header class="letter-header">
+                <span class="date" id="letterDate">12 de Dezembro de 2026</span>
+                <button class="close-btn" id="closeBtn" title="Fechar carta">✕</button>
+            </header>
+
+            <div class="letter-body" contenteditable="false" id="letterContent">
+                <p class="salutation">Querida Maria Clara </p>
+                
+              <div class="letter-body" contenteditable="false" id="letterContent">
+    <p class="salutation">Minha amiga de Oração</p>
+    
+    <p>Quando o sorteio do amigo de oração saiu e apareceu o seu nome, fiquei pensando no que escolher. Como a gente ainda não tem tanta convivência, a escolha foi feita na base da boa intuição e na torcida para que você goste!</p>
+    
+    <p>Apesar de não sabermos muito da rotina um do outro, o pouco que já vi mostra que você é uma pessoa muito simpática e com uma energia super positiva. Então, além do presente, resolvi mandar esse bilhete digital diferente só para deixar a entrega um pouco mais divertida.</p>
+    
+    <p>Espero que o presente seja do seu agrado e que a gente tenha mais oportunidades de bater um papo qualquer dia desses.</p>
+
+    <p>Que o seu final de ano seja incrível e cheio de momentos bons!</p>
+    
+                <p>Que este dia traga boas surpresas, tranquilidade e motivos sinceros para sorrir. Sempre que precisar, saiba que há alguém torcendo pelas suas conquistas. Que Deus abençoe sua vida e de toda sua familia, que você siga em seu caminho se aprofudando cada dia mais.</p>
+                
+                <p>E que Deus abençoe grandemente você e toda sua familia, que você tenha muitas bênçãos e felicidades.</p>
+             
+                <p class="closing">Com carinho,</p>
+                <p class="signature">Darlan Victor</p>
+            </div>
+
+            <footer class="letter-footer">
+                <button class="action-btn" id="editBtn">✏️ Editar Texto</button>
+                <button class="action-btn" onclick="window.print()">🖨️ Imprimir / Salvar PDF</button>
+            </footer>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
